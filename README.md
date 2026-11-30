@@ -1,0 +1,2 @@
+# zirzaa
+my setup profile

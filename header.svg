@@ -1,0 +1,82 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07130d" />
+      <stop offset="50%" stop-color="#0d1f16" />
+      <stop offset="100%" stop-color="#07130d" />
+    </linearGradient>
+
+    
+    <linearGradient id="leafTextGrad" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0%" stop-color="#4ade80" />
+      <stop offset="50%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#86efac" />
+    </linearGradient>
+
+    
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#166534" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="900" height="230" rx="14" fill="url(#bgGrad)" />
+  <rect width="900" height="230" rx="14" fill="url(#grid)" />
+  <rect x="1" y="1" width="898" height="228" rx="13" stroke="#15803d" stroke-opacity="0.5" stroke-width="1.5" />
+
+  
+  <path d="M18 42 V18 H42" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M858 18 H882 V42" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M18 188 V212 H42" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M858 212 H882 V188" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" />
+
+  
+  <g opacity="0.85">
+    
+    <path d="M48 26 C62 14, 80 20, 74 36 C68 48, 50 42, 48 26 Z" fill="#22c55e" />
+    <path d="M48 26 Q62 31 74 36" stroke="#052e16" stroke-width="1.2" fill="none" />
+    
+    <path d="M82 20 C92 10, 106 15, 100 28 C95 36, 83 32, 82 20 Z" fill="#4ade80" opacity="0.75" />
+    
+    <path d="M845 196 C830 208, 812 202, 818 186 C824 174, 842 180, 845 196 Z" fill="#22c55e" />
+    <path d="M845 196 Q831 191 818 186" stroke="#052e16" stroke-width="1.2" fill="none" />
+    
+    <path d="M808 202 C798 212, 784 207, 790 194 C795 186, 807 190, 808 202 Z" fill="#86efac" opacity="0.65" />
+  </g>
+
+  
+  <rect x="40" y="46" width="168" height="22" rx="11" fill="#052e16" stroke="#22c55e" stroke-width="1" />
+  <circle cx="54" cy="57" r="4" fill="#4ade80" />
+  <text x="66" y="61" fill="#86efac" font-family="monospace" font-size="11" font-weight="bold">SYSTEM // ONLINE</text>
+
+  <rect x="218" y="46" width="128" height="22" rx="11" fill="#052e16" stroke="#166534" stroke-width="1" />
+  <text x="233" y="61" fill="#4ade80" font-family="monospace" font-size="11">OPEN-SOURCE</text>
+
+  <text x="855" y="61" text-anchor="end" fill="#4ade80" font-family="monospace" font-size="12" opacity="0.9">@zirzaa</text>
+
+  
+  <text x="40" y="114" fill="url(#leafTextGrad)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="1.2">
+    MUHAMMAD APZIRZA RAFI
+  </text>
+
+  
+  <text x="40" y="143" fill="#d1fae5" font-family="monospace" font-size="14.5">
+    Applied AI &amp; Open-Source Enthusiast  |  Informatics Student
+  </text>
+
+  
+  <g font-family="monospace" font-size="11.5" font-weight="bold">
+    <rect x="40" y="166" width="95" height="26" rx="6" fill="#052e16" stroke="#22c55e" stroke-width="1" />
+    <text x="87" y="183" text-anchor="middle" fill="#86efac">🐍 PYTHON</text>
+
+    <rect x="145" y="166" width="105" height="26" rx="6" fill="#052e16" stroke="#22c55e" stroke-width="1" />
+    <text x="197" y="183" text-anchor="middle" fill="#86efac">🔥 PYTORCH</text>
+
+    <rect x="260" y="166" width="150" height="26" rx="6" fill="#052e16" stroke="#22c55e" stroke-width="1" />
+    <text x="335" y="183" text-anchor="middle" fill="#86efac">👁️ COMPUTER VISION</text>
+
+    <rect x="420" y="166" width="125" height="26" rx="6" fill="#052e16" stroke="#22c55e" stroke-width="1" />
+    <text x="482" y="183" text-anchor="middle" fill="#86efac">🐧 LINUX / KSL</text>
+  </g>
+</svg>

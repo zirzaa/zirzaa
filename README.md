@@ -1,28 +1,28 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Muhammad Apzirza Rafi Banner" />
+  <img src="./header.svg" width="100%" alt="Muhammad Apzirza Rafi" />
 
-  <h3>Applied AI & Open-Source Enthusiast 🌿</h3>
+  <br/><br/>
 
-  <!-- Badges Hijau -->
+  <!-- Badges Minimalis Hijau Daun -->
   <p>
     <a href="mailto:muhammadapzirzarafi1@gmail.com">
-      <img src="https://img.shields.io/badge/Email-muhammadapzirzarafi1%40gmail.com-15803d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-muhammadapzirzarafi1%40gmail.com-14532d?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://instagram.com/apzirzaa_14">
-      <img src="https://img.shields.io/badge/Instagram-%40apzirzaa__14-166534?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+      <img src="https://img.shields.io/badge/Instagram-%40apzirzaa__14-15803d?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=zirzaa&label=PROFILE%20VIEWS&color=22c55e&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=zirzaa&label=Views&color=166534&style=flat-square" alt="Profile Views" />
   </p>
 </div>
 
-<!-- Layout 2 Kolom (Kode di Kiri, Animasi Setup Developer di Kanan) -->
+<!-- Layout 2 Kolom Clean -->
 <table>
   <tr>
-    <td width="63%" valign="middle">
+    <td width="64%" valign="middle">
       <img src="./profile-code.svg" width="100%" alt="apzirza.py" />
     </td>
-    <td width="37%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="100%" alt="Developer Setup" />
+    <td width="36%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="95%" alt="Developer Setup" />
     </td>
   </tr>
 </table>
@@ -36,8 +36,7 @@
 
 <br/>
 
-<!-- GitHub Stats dengan Aksen Hijau -->
+<!-- Contribution Streak (Lebih Stabil & Tema Hijau Daun) -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zirzaa&show_icons=true&bg_color=09150e&title_color=4ade80&icon_color=22c55e&text_color=d1fae5&border_color=15803d" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zirzaa&layout=compact&bg_color=09150e&title_color=4ade80&text_color=d1fae5&border_color=15803d" height="165" />
+  <img src="https://streak-stats.demolab.com?user=zirzaa&theme=dark&background=0f1713&border=2d4a3a&ring=22c55e&fire=4ade80&currStreakLabel=86efac&sideLabels=cbd5e1&dates=64748b" alt="GitHub Streak" />
 </div>

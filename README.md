@@ -44,3 +44,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/zirzaa/zirzaa/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zirzaa&bg_color=0f1713&color=86efac&line=22c55e&point=4ade80&area=true&area_color=15803d&hide_border=true" width="100%" alt="Activity Graph" />
+</div>

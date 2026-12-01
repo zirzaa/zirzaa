@@ -40,3 +40,7 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=zirzaa&theme=dark&background=0f1713&border=2d4a3a&ring=22c55e&fire=4ade80&currStreakLabel=86efac&sideLabels=cbd5e1&dates=64748b" alt="GitHub Streak" />
 </div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/zirzaa/zirzaa/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</div>

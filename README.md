@@ -22,7 +22,7 @@
       <img src="./profile-code.svg" width="100%" alt="apzirza.py" />
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="95%" alt="Developer Setup" />
+      <img src="./setup-avatar.png" width="95%" alt="Apzirza Developer Setup" />
     </td>
   </tr>
 </table>

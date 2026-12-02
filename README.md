@@ -31,7 +31,7 @@
 
 <!-- Tech Stack Icons -->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,git,github,linux,opensuse,gnome,vscode,figma&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,git,github,linux,opensuse,vscode,figma&theme=dark" alt="Tech Stack" />
 </div>
 
 <br/>

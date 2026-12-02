@@ -1,74 +1,94 @@
-<svg width="540" height="385" viewBox="0 0 540 385" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="540" height="390" viewBox="0 0 540 390" fill="none" xmlns="http://www.w3.org/2000/svg">
   
-  <rect width="540" height="385" rx="14" fill="#0f1713" stroke="#2d4a3a" stroke-width="1.5" />
+  <rect width="540" height="390" rx="14" fill="#0f1713" stroke="#2d4a3a" stroke-width="1.5" />
   
   
-  <path d="M1 14 C1 6.8 6.8 1 14 1 H526 C533.2 1 539 6.8 539 14 V46 H1 V14 Z" fill="#15221b" />
-  <line x1="1" y1="46" x2="539" y2="46" stroke="#243b2e" stroke-width="1.2" />
+  <path d="M1 14 C1 6.8 6.8 1 14 1 H526 C533.2 1 539 6.8 539 14 V42 H1 V14 Z" fill="#15221b" />
+  <line x1="1" y1="42" x2="539" y2="42" stroke="#243b2e" stroke-width="1.2" />
 
   
-  <circle cx="24" cy="24" r="6" fill="#e11d48" opacity="0.85" />
-  <circle cx="44" cy="24" r="6" fill="#d97706" opacity="0.85" />
-  <circle cx="64" cy="24" r="6" fill="#16a34a" opacity="0.95" />
+  <circle cx="22" cy="22" r="5" fill="#e11d48" opacity="0.85" />
+  <circle cx="38" cy="22" r="5" fill="#d97706" opacity="0.85" />
+  <circle cx="54" cy="22" r="5" fill="#16a34a" opacity="0.95" />
 
   
-  <text x="88" y="29" fill="#cbd5e1" font-family="Consolas, monospace" font-size="14" font-weight="600">apzirza.py</text>
-  <rect x="418" y="12" width="106" height="24" rx="6" fill="#16a34a" fill-opacity="0.15" stroke="#16a34a" stroke-opacity="0.5" stroke-width="1" />
-  <text x="471" y="28" text-anchor="middle" fill="#4ade80" font-family="Consolas, monospace" font-size="11" font-weight="bold">LIVE // UTF-8</text>
+  <text x="76" y="26" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12.5" font-weight="600">apzirza.py</text>
+  <rect x="424" y="10" width="102" height="22" rx="6" fill="#16a34a" fill-opacity="0.15" stroke="#16a34a" stroke-opacity="0.5" stroke-width="1" />
+  <text x="475" y="24.5" text-anchor="middle" fill="#4ade80" font-family="Consolas, monospace" font-size="10" font-weight="bold">LIVE // UTF-8</text>
 
   
-  <g fill="#4b6356" font-family="Consolas, monospace" font-size="15.5" text-anchor="end" font-weight="bold">
-    <text x="38" y="84">01</text>
-    <text x="38" y="114">02</text>
-    <text x="38" y="144">03</text>
-    <text x="38" y="174">04</text>
-    <text x="38" y="204">05</text>
-    <text x="38" y="234">06</text>
-    <text x="38" y="264">07</text>
-    <text x="38" y="294">08</text>
-    <text x="38" y="324">09</text>
-    <text x="38" y="354">10</text>
+  <g fill="#4b6356" font-family="Consolas, monospace" font-size="13" text-anchor="end" font-weight="bold">
+    <text x="34" y="68">01</text>
+    <text x="34" y="91">02</text>
+    <text x="34" y="114">03</text>
+    <text x="34" y="137">04</text>
+    <text x="34" y="160">05</text>
+    <text x="34" y="183">06</text>
+    <text x="34" y="206">07</text>
+    <text x="34" y="229">08</text>
+    <text x="34" y="252">09</text>
+    <text x="34" y="275">10</text>
+    <text x="34" y="298">11</text>
+    <text x="34" y="321">12</text>
+    <text x="34" y="344">13</text>
+    <text x="34" y="367">14</text>
   </g>
 
   
-  <g font-family="Consolas, monospace" font-size="15.5">
-    <text x="54" y="84" fill="#64748b" font-style="italic"># Applied AI &amp; Open-Source Enthusiast</text>
+  <g font-family="Consolas, monospace" font-size="13">
+    <text x="50" y="68" fill="#64748b" font-style="italic"># Applied AI &amp; Open-Source Enthusiast</text>
     
-    <text x="54" y="114">
+    <text x="50" y="91">
       <tspan fill="#4ade80" font-weight="bold">class</tspan>
       <tspan fill="#f8fafc" font-weight="bold"> MuhammadApzirzaRafi</tspan><tspan fill="#94a3b8">:</tspan>
     </text>
 
-    <text x="76" y="144">
+    <text x="68" y="114">
       <tspan fill="#86efac">alias</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Apzirza"</tspan>
     </text>
 
-    <text x="76" y="174">
+    <text x="68" y="137">
+      <tspan fill="#86efac">location</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Yogyakarta, Indonesia"</tspan>
+    </text>
+
+    <text x="68" y="160">
       <tspan fill="#86efac">university</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"UIN Sunan Kalijaga Yogyakarta"</tspan>
     </text>
 
-    <text x="76" y="204">
+    <text x="68" y="183">
       <tspan fill="#86efac">leadership</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Ketua Umum HMPS Informatika 2026"</tspan>
     </text>
 
-    <text x="76" y="234">
+    <text x="68" y="206">
       <tspan fill="#86efac">community</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Kelompok Studi Linux (KSL)"</tspan>
     </text>
 
-    <text x="76" y="264">
+    <text x="68" y="229">
       <tspan fill="#86efac">languages</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"Python"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Java"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"SQL"</tspan><tspan fill="#94a3b8">]</tspan>
     </text>
 
-    <text x="76" y="294">
+    <text x="68" y="252">
       <tspan fill="#86efac">ai_stack</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"PyTorch"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"OpenCV"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Pandas"</tspan><tspan fill="#94a3b8">]</tspan>
     </text>
 
-    <text x="76" y="324">
-      <tspan fill="#86efac">os_env</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"Ubuntu Linux"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"openSUSE"</tspan><tspan fill="#94a3b8">]</tspan>
+    <text x="68" y="275">
+      <tspan fill="#86efac">os_env</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"openSUSE"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"GNOME Desktop"</tspan><tspan fill="#94a3b8">]</tspan>
     </text>
 
-    <text x="76" y="354">
+    <text x="68" y="298">
       <tspan fill="#86efac">focus</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"Computer Vision"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Applied AI"</tspan><tspan fill="#94a3b8">]</tspan>
+    </text>
+
+    <text x="68" y="321">
+      <tspan fill="#86efac">hobbies</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"Gym"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Movies"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Travelling"</tspan><tspan fill="#94a3b8">]</tspan>
+    </text>
+
+    <text x="68" y="344">
+      <tspan fill="#86efac">favorite_food</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Wonogiri chicken noodles"</tspan>
+    </text>
+
+    <text x="68" y="367">
+      <tspan fill="#86efac">zodiac</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Aries"</tspan>
     </text>
   </g>
 </svg>

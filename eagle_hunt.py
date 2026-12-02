@@ -74,7 +74,8 @@ if not chicks_data:
 chicks_data.sort(key=lambda item: (item[0], item[1]))
 
 total_targets = len(chicks_data)
-duration = max(14.0, total_targets * 0.85)  # Durasi satu siklus perburuan (detik)
+# Dipercepat: minimal 6.5 detik atau 0.38 detik per anak ayam
+duration = max(6.5, total_targets * 0.38)
 
 # 3. Buat elemen Anak Ayam Kuning yang menghilang saat disambar Elang
 prey_elements = []
@@ -129,7 +130,7 @@ key_times_str = "; ".join(key_times)
 width = offset_x * 2 + len(weeks) * step
 height = offset_y + 7 * step + 18
 
-# 5. Rakit file SVG lengkap dengan Burung Elang mengepakkan sayap
+# 5. Rakit file SVG lengkap dengan Burung Elang mengepakkan sayap lebih lincah
 svg_content = f'''<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="eagleBody" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -161,9 +162,9 @@ svg_content = f'''<svg width="{width}" height="{height}" viewBox="0 0 {width} {h
     
     <!-- Skala & Posisi Pusat Elang -->
     <g transform="translate(-16, -14) scale(1.15)">
-      <!-- Sayap Belakang (Kepakan) -->
+      <!-- Sayap Belakang (Kepakan Lincah) -->
       <path d="M 12 11 Q 4 1, -2 6 Q 5 11, 10 13 Z" fill="#451a03">
-        <animateTransform attributeName="transform" type="rotate" values="-18 12 12; 22 12 12; -18 12 12" dur="0.45s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="-18 12 12; 22 12 12; -18 12 12" dur="0.32s" repeatCount="indefinite"/>
       </path>
 
       <!-- Ekor Elang (Putih-Cokelat) -->
@@ -188,7 +189,7 @@ svg_content = f'''<svg width="{width}" height="{height}" viewBox="0 0 {width} {h
 
       <!-- Sayap Depan Utama (Kepakan Dinamis) -->
       <path d="M 13 12 Q 6 0, -3 4 Q 3 12, 11 14 Z" fill="url(#wingGrad)" stroke="#d97706" stroke-width="0.4">
-        <animateTransform attributeName="transform" type="rotate" values="25 13 12; -28 13 12; 25 13 12" dur="0.45s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="25 13 12; -28 13 12; 25 13 12" dur="0.32s" repeatCount="indefinite"/>
       </path>
     </g>
   </g>
@@ -199,4 +200,4 @@ os.makedirs("dist", exist_ok=True)
 with open("dist/eagle-hunt.svg", "w", encoding="utf-8") as f:
     f.write(svg_content)
 
-print("Berhasil membuat dist/eagle-hunt.svg dengan anak ayam kuning!")
+print("Berhasil membuat dist/eagle-hunt.svg versi lebih cepat!")

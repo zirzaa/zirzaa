@@ -1,6 +1,6 @@
-<svg width="540" height="390" viewBox="0 0 540 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="540" height="413" viewBox="0 0 540 413" fill="none" xmlns="http://www.w3.org/2000/svg">
   
-  <rect width="540" height="390" rx="14" fill="#0f1713" stroke="#2d4a3a" stroke-width="1.5" />
+  <rect width="540" height="413" rx="14" fill="#0f1713" stroke="#2d4a3a" stroke-width="1.5" />
   
   
   <path d="M1 14 C1 6.8 6.8 1 14 1 H526 C533.2 1 539 6.8 539 14 V42 H1 V14 Z" fill="#15221b" />
@@ -32,6 +32,7 @@
     <text x="34" y="321">12</text>
     <text x="34" y="344">13</text>
     <text x="34" y="367">14</text>
+    <text x="34" y="390">15</text>
   </g>
 
   
@@ -80,18 +81,18 @@
     </text>
 
     <text x="68" y="321">
-      <tspan fill="#86efac">hobbies</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"Gym"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Movies"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Travelling"</tspan><tspan fill="#94a3b8">]</tspan>
+      <tspan fill="#86efac">hobbies</tspan> <tspan fill="#94a3b8">= [</tspan><tspan fill="#d1fae5">"Movies"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Gym"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#d1fae5">"Travelling"</tspan><tspan fill="#94a3b8">]</tspan>
     </text>
 
     <text x="68" y="344">
-      <tspan fill="#86efac">favorite_food</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Wonogiri chicken noodles"</tspan>
+      <tspan fill="#86efac">favorite_food</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Mie Ayam"</tspan>
     </text>
 
     <text x="68" y="367">
-      <tspan fill="#86efac">zodiac</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Aries"</tspan>
+      <tspan fill="#86efac">zodiac</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Aries (April 1)"</tspan>
     </text>
 
-    <text x="68" y="367">
+    <text x="68" y="390">
       <tspan fill="#86efac">status</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Single"</tspan>
     </text>
   </g>

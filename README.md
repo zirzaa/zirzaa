@@ -21,9 +21,8 @@
     <td width="63%" valign="middle">
       <img src="./profile-code.svg" width="100%" alt="apzirza.py" />
     </td>
-    <td width="37%" align="center" valign="bottom">
-      <img src="./setup-card.svg" width="100%" alt="Workspace Header" /><br/>
-      <img src="./setup-avatar.png" width="88%" alt="Apzirza Workspace" />
+    <td width="37%" align="center" valign="middle">
+      <img src="./setup-avatar.png" width="100%" alt="Apzirza Workspace" />
     </td>
   </tr>
 </table>

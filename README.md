@@ -43,7 +43,7 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zirzaa/zirzaa/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/zirzaa/zirzaa/output/eagle-hunt.svg" width="100%" alt="Eagle Hunting Yellow Chicks" />
 </div>
 
 <div align="center">

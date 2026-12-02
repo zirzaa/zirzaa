@@ -90,5 +90,9 @@
     <text x="68" y="367">
       <tspan fill="#86efac">zodiac</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Aries"</tspan>
     </text>
+
+    <text x="68" y="367">
+      <tspan fill="#86efac">status</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#d1fae5">"Single"</tspan>
+    </text>
   </g>
 </svg>

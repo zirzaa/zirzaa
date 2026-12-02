@@ -18,11 +18,11 @@
 <!-- Layout 2 Kolom Clean -->
 <table>
   <tr>
-    <td width="64%" valign="middle">
+    <td width="63%" valign="middle">
       <img src="./profile-code.svg" width="100%" alt="apzirza.py" />
     </td>
-    <td width="36%" align="center" valign="middle">
-      <img src="./setup-avatar.png" width="95%" alt="Apzirza Developer Setup" />
+    <td width="37%" align="center" valign="middle">
+      <img src="./setup-card.svg" width="100%" alt="Apzirza Workspace" />
     </td>
   </tr>
 </table>

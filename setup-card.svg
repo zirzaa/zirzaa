@@ -1,0 +1,55 @@
+<svg width="310" height="300" viewBox="0 0 310 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <radialGradient id="greenGlow" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#15803d" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0f1713" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="cardLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ade80" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+
+    
+    <clipPath id="cardClip">
+      <rect x="1" y="38" width="308" height="261" rx="13" />
+    </clipPath>
+  </defs>
+
+  
+  <rect width="310" height="300" rx="14" fill="#0f1713" stroke="#2d4a3a" stroke-width="1.2" />
+
+  
+  <path d="M1 14 C1 6.8 6.8 1 14 1 H296 C303.2 1 309 6.8 309 14 V38 H1 V14 Z" fill="#15221b" />
+  <line x1="1" y1="38" x2="309" y2="38" stroke="#243b2e" stroke-width="1" />
+
+  
+  <circle cx="20" cy="20" r="5" fill="#e11d48" opacity="0.8" />
+  <circle cx="36" cy="20" r="5" fill="#d97706" opacity="0.8" />
+  <circle cx="52" cy="20" r="5" fill="#16a34a" opacity="0.9" />
+
+  
+  <text x="72" y="24" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12" font-weight="600">workspace.env</text>
+  <circle cx="288" cy="20" r="4" fill="#4ade80" />
+
+  
+  <rect x="1" y="38" width="308" height="261" fill="url(#greenGlow)" />
+
+  <g opacity="0.75">
+    
+    <path d="M26 56 C40 47, 52 56, 43 69 C35 77, 23 68, 26 56 Z" fill="url(#cardLeaf)" transform="rotate(-15 34 62)" />
+    <path d="M27 57 Q35 63 42 68" stroke="#dcfce7" stroke-width="0.9" stroke-opacity="0.6" fill="none" transform="rotate(-15 34 62)" />
+    
+    <path d="M56 50 C66 44, 75 50, 68 60 C62 66, 54 59, 56 50 Z" fill="#4ade80" opacity="0.65" transform="rotate(20 62 54)" />
+    
+    <path d="M272 54 C284 46, 294 54, 286 66 C279 73, 269 65, 272 54 Z" fill="url(#cardLeaf)" transform="rotate(18 280 58)" />
+  </g>
+
+  
+  <g clip-path="url(#cardClip)">
+    
+  </g>
+</svg>

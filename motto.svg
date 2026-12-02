@@ -1,0 +1,96 @@
+<svg width="900" height="64" viewBox="0 0 900 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="flyLeafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac" />
+      <stop offset="50%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#14532d" />
+    </linearGradient>
+
+    
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <g id="flyingLeaf">
+      <path d="M0 0 C10 -11, 28 -10, 36 0 C28 10, 10 11, 0 0 Z" fill="url(#flyLeafGrad)" />
+      <path d="M2 0 Q18 -1 34 0" stroke="#dcfce7" stroke-width="0.9" stroke-opacity="0.65" fill="none" />
+      <path d="M10 0 L15 -5 M18 0 L23 -5 M10 0 L15 5 M18 0 L23 5" stroke="#dcfce7" stroke-width="0.65" stroke-opacity="0.45" fill="none" />
+    </g>
+  </defs>
+
+  
+  <rect x="100" y="4" width="700" height="56" rx="28" fill="url(#centerGlow)" />
+
+  
+  <g opacity="0.85">
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-40 16" to="940 44" dur="11s" repeatCount="indefinite" />
+      <use href="#flyingLeaf" transform="scale(0.85)">
+        <animateTransform attributeName="transform" type="rotate" values="-15 18 0; 25 18 0; -15 18 0" dur="3.5s" repeatCount="indefinite" />
+      </use>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-60 48" to="940 14" dur="14s" begin="2s" repeatCount="indefinite" />
+      <use href="#flyingLeaf" transform="scale(0.68)">
+        <animateTransform attributeName="transform" type="rotate" values="20 18 0; -20 18 0; 20 18 0" dur="4s" repeatCount="indefinite" />
+      </use>
+    </g>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-50 28" to="940 34" dur="12.5s" begin="5.5s" repeatCount="indefinite" />
+      <use href="#flyingLeaf" transform="scale(0.75)">
+        <animateTransform attributeName="transform" type="rotate" values="-25 18 0; 15 18 0; -25 18 0" dur="3.8s" repeatCount="indefinite" />
+      </use>
+    </g>
+
+    
+    <circle cx="180" cy="22" r="2.5" fill="#4ade80" opacity="0.6">
+      <animate attributeName="cy" values="22;14;22" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="720" cy="42" r="2.5" fill="#86efac" opacity="0.6">
+      <animate attributeName="cy" values="42;34;42" dur="3.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1.5" text-anchor="middle">
+    
+    
+    <text x="275" y="39" fill="#86efac" opacity="0">
+      Bismillah
+      <animate attributeName="opacity" values="0; 1; 1; 1; 0" keyTimes="0; 0.14; 0.72; 0.88; 1" dur="7.5s" repeatCount="indefinite" />
+    </text>
+
+    
+    <circle cx="385" cy="32" r="3" fill="#22c55e" opacity="0">
+      <animate attributeName="opacity" values="0; 0; 0.9; 0.9; 0" keyTimes="0; 0.22; 0.30; 0.88; 1" dur="7.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <text x="465" y="39" fill="#4ade80" opacity="0">
+      Lillah
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0" keyTimes="0; 0.26; 0.40; 0.88; 1" dur="7.5s" repeatCount="indefinite" />
+    </text>
+
+    
+    <circle cx="545" cy="32" r="3" fill="#22c55e" opacity="0">
+      <animate attributeName="opacity" values="0; 0; 0.9; 0.9; 0" keyTimes="0; 0.48; 0.56; 0.88; 1" dur="7.5s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <text x="635" y="39" fill="#22c55e" opacity="0">
+      Kaffah
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0" keyTimes="0; 0.52; 0.66; 0.88; 1" dur="7.5s" repeatCount="indefinite" />
+    </text>
+
+  </g>
+</svg>

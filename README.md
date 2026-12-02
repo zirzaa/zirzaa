@@ -1,7 +1,8 @@
 <div align="center">
   <img src="./header.svg" width="100%" alt="Muhammad Apzirza Rafi" />
 
-  <br/><br/>
+  <!-- Animasi Bismillah • Lillah • Kaffah + Dedaunan -->
+  <img src="./motto.svg" width="100%" alt="Bismillah Lillah Kaffah" />
 
   <!-- Badges Minimalis Hijau Daun -->
   <p>

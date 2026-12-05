@@ -31,7 +31,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,git,github,linux,opensuse,gnome,vscode,figma&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,git,github,linux,vscode,figma&theme=dark" alt="Tech Stack" />
 </p>
 
 <br/>
@@ -46,7 +46,5 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=zirzaa&theme=matrix&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
-  </a>
+  <img src="https://github-profile-trophy.vercel.app/?username=zirzaa&theme=matrix&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
 </p>

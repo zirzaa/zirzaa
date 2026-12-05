@@ -30,10 +30,9 @@
 
 <br/>
 
-<!-- Tech Stack Icons -->
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,git,github,linux,vscode,figma&theme=dark" alt="Tech Stack" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,opencv,java,git,github,linux,opensuse,gnome,vscode,figma&theme=dark" alt="Tech Stack" />
+</p>
 
 <br/>
 
@@ -46,6 +45,8 @@
   <img src="https://raw.githubusercontent.com/zirzaa/zirzaa/output/eagle-hunt.svg" width="100%" alt="Eagle Hunting Yellow Chicks" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zirzaa&bg_color=0f1713&color=86efac&line=22c55e&point=4ade80&area=true&area_color=15803d&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=zirzaa&theme=matrix&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub Trophies" />
+  </a>
+</p>
